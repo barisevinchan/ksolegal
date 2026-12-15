@@ -51,13 +51,14 @@ export default async function PracticeAreasPage({
 
       <Container>
         {/*
-          14 kart. Kırılımlar `/ekibimiz` ile aynı (sm:2, lg:3) — iki liste
+          15 kart. Kırılımlar `/ekibimiz` ile aynı (sm:2, lg:3) — iki liste
           sayfası aynı ritmi paylaşsın diye.
 
           `sm:auto-rows-fr`: tüm satır izleri en uzun satıra eşitlenir,
-          böylece 14 kartın hepsi aynı yükseklikte durur ve özet uzunluğu
-          farkı satır bandını bozmaz. Son satırda iki kart kalır (14 = 4×3+2);
-          grid'de bu iki öğe kendi kolon izinde durduğu için yatayda YAYILMAZ,
+          böylece 15 kartın hepsi aynı yükseklikte durur ve özet uzunluğu
+          farkı satır bandını bozmaz. Masaüstünde 15 = 5×3, yani son satır da
+          dolu; `sm`'de (2 kolon) son satırda tek kart kalır (15 = 7×2+1) ve
+          grid'de bu öğe kendi kolon izinde durduğu için yatayda YAYILMAZ,
           `flex-grow` kullanılmaz.
 
           Mobilde uygulanmaz: tek kolonda yan yana kart olmadığı için

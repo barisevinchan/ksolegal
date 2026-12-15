@@ -38,7 +38,8 @@ export async function generateMetadata({
   if (!area) return {};
 
   // Nötr, açıklayıcı meta açıklama — anahtar kelime yığmadan (Madde 7/e).
-  // Overview'ın ilk cümlesi; 14 alanda 116–171 karakter aralığında.
+  // Overview'ın ilk cümlesi; 15 alanda TR 127–206, EN 116–173 karakter
+  // aralığında.
   return buildPageMetadata({
     locale: locale as Locale,
     title: pick(area.title, locale),

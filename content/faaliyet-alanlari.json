@@ -1,5 +1,5 @@
 {
-  "_note": "Faaliyet alanları — kaynak: kaynak/icerik/www.kso.av.tr tasarım.pdf 'PRACTICE AREAS' bölümü. İlk 13 alan PDF'teki sırayla; 14. alan (Göçmenlik Hukuku / Immigration Law, id gocmenlik-hukuku) PDF'te YOKTUR, kullanıcının 25.08.2026 talimatıyla İş Hukuku'ndan hemen sonraya eklendi — metni PDF'ten değil doğrudan kullanıcıdan gelir, tek paragraflık 'overview'ı bu yüzden 13'lük kalıptan (2 paragraf) sapar. İNGİLİZCE METİN (ilk 13 alanda) MÜŞTERİNİN KENDİ METNİDİR ve değiştirilmemiştir; yalnızca PDF çıkarımında bozulan 'tax' kelimesi (13. alanda 7 yerde 'ta' olarak çıkmıştı) düzeltilmiştir. Türkçe metinler TASLAK ÇEVİRİDİR ve müşteri onayı beklemektedir; terim tercihleri docs/terminoloji.md dosyasındadır. Yapı PDF ile birebir: 'overview' 2 paragraf (14. alan hariç), 'coreServices' düz madde listesi. Liste kartındaki özet ve meta description overview[0]'ın İLK CÜMLESİNDEN türetilir (src/lib/content.ts → firstSentence), ayrı bir alanda tekrarlanmaz — müşteri paragrafı düzelttiğinde kart metni kaymasın diye. Slug'lar nötrdür, anahtar kelime içermez (TBB Reklam Yasağı Yönetmeliği Madde 7/e). 'id' avukatlar.json'daki practiceAreas alanının anahtarıdır ve Türkçe slug ile aynıdır. Alanda çalışan avukatlar avukatlar.json'dan TÜRETİLİR, burada tekrarlanmaz. ⚠️ 11. alanın overview[1] cümlesi 'deneyim' vurgusu içerir — CLAUDE.md 'Kaydedilen sapmalar' tablosu satır 8.",
+  "_note": "Faaliyet alanları — kaynak: kaynak/icerik/www.kso.av.tr tasarım.pdf 'PRACTICE AREAS' bölümü. İlk 13 alan PDF'teki sırayla; 14. alan (Göçmenlik Hukuku / Immigration Law, id gocmenlik-hukuku) PDF'te YOKTUR, kullanıcının 25.08.2026 talimatıyla İş Hukuku'ndan hemen sonraya eklendi — metni PDF'ten değil doğrudan kullanıcıdan gelir, tek paragraflık 'overview'ı bu yüzden 13'lük kalıptan (2 paragraf) sapar. İNGİLİZCE METİN (ilk 13 alanda) MÜŞTERİNİN KENDİ METNİDİR ve değiştirilmemiştir; yalnızca PDF çıkarımında bozulan 'tax' kelimesi (13. alanda 7 yerde 'ta' olarak çıkmıştı) düzeltilmiştir. Türkçe metinler TASLAK ÇEVİRİDİR ve müşteri onayı beklemektedir; terim tercihleri docs/terminoloji.md dosyasındadır. Yapı PDF ile birebir: 'overview' 2 paragraf (14. alan hariç), 'coreServices' düz madde listesi. Liste kartındaki özet ve meta description overview[0]'ın İLK CÜMLESİNDEN türetilir (src/lib/content.ts → firstSentence), ayrı bir alanda tekrarlanmaz — müşteri paragrafı düzelttiğinde kart metni kaymasın diye. Slug'lar nötrdür, anahtar kelime içermez (TBB Reklam Yasağı Yönetmeliği Madde 7/e). 'id' avukatlar.json'daki practiceAreas alanının anahtarıdır ve Türkçe slug ile aynıdır. Alanda çalışan avukatlar avukatlar.json'dan TÜRETİLİR, burada tekrarlanmaz. ⚠️ 11. alanın overview[1] cümlesi 'deneyim' vurgusu içerir — CLAUDE.md 'Kaydedilen sapmalar' tablosu satır 8. 15.12.2026: 15. alan (Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri / Energy Law and Electricity Market Regulation, id enerji-hukuku-ve-elektrik-piyasasi-duzenlemeleri) dizinin SONUNA eklendi. Kaynak: kaynak/icerik/KSO_Enerji_Hukuku_ve_Elektrik_Piyasasi_Duzenlemeleri_TR_EN.docx; overview (2 paragraf) ve coreServices (10 madde) script ile docx'ten birebir aktarıldı. Bu alanda TÜRKÇE METİN DE MÜŞTERİNİN KENDİ METNİDİR (taslak çeviri değildir; yukarıdaki 'Türkçe metinler TASLAK ÇEVİRİDİR' ifadesi bu alan için geçerli değil). Alanda çalışan avukat: docx yalnızca Türkan İrem Yalçın'ı belirtir (avukatlar.json → practiceAreas).",
   "areas": [
     {
       "id": "sirketler-ve-ticaret-hukuku",
@@ -836,6 +836,69 @@
         {
           "tr": "İzinler, ruhsatlar ve düzenleyici kararlardan doğan idari uyuşmazlıklar konusunda danışmanlık",
           "en": "Advising on administrative disputes arising from permits, licenses and regulatory decisions"
+        }
+      ]
+    },
+    {
+      "id": "enerji-hukuku-ve-elektrik-piyasasi-duzenlemeleri",
+      "slug": {
+        "tr": "enerji-hukuku-ve-elektrik-piyasasi-duzenlemeleri",
+        "en": "energy-law-and-electricity-market-regulation"
+      },
+      "title": {
+        "tr": "Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri",
+        "en": "Energy Law and Electricity Market Regulation"
+      },
+      "overview": [
+        {
+          "tr": "Elektrik üreticilerine, dağıtım ve tedarik şirketlerine, yatırımcılara ve sanayi kuruluşlarına enerji yatırımları, elektrik ticareti ve mevzuata uyum konularında danışmanlık veriyoruz. Tarife ve mevzuat değişikliklerinin müvekkillerimizin mevcut sözleşmelerini ve günlük faaliyetlerini nasıl etkilediğini değerlendiriyoruz.",
+          "en": "We advise power producers, electricity distributors and suppliers, investors and industrial consumers on energy projects, electricity trading and regulatory compliance. We assess how changes in tariffs and regulations affect our clients’ existing contracts and day-to-day operations."
+        },
+        {
+          "tr": "Yenilenebilir enerji projelerinde arazi kullanım haklarını, izinleri ve şebekeye bağlantı koşullarını yatırım kararı öncesinde inceliyoruz. Uzun vadeli elektrik tedarik sözleşmelerinde fiyatın nasıl güncelleneceğini ve fiilî tüketimin taahhüt edilen miktardan sapması hâlinde ek maliyetleri hangi tarafın üstleneceğini müzakere ediyoruz.",
+          "en": "Before clients invest in renewable energy projects, we review land rights, permits and grid connection requirements. In long-term electricity supply agreements, we negotiate how prices are adjusted and which party bears the additional costs if actual consumption differs from the contracted volume."
+        }
+      ],
+      "coreServices": [
+        {
+          "tr": "Enerji Piyasası Düzenleme Kurumu (EPDK) nezdinde önlisans ve lisans başvuruları ile lisans tadil ve yenileme işlemlerinin takibi",
+          "en": "Assisting with applications to Türkiye’s Energy Market Regulatory Authority (EMRA) for preliminary licenses, licenses, license amendments and renewals"
+        },
+        {
+          "tr": "Güneş ve rüzgâr enerjisi projelerinde hukuki durum tespiti, pay ve tesis devirlerinde izin ve bildirim yükümlülüklerinin değerlendirilmesi",
+          "en": "Conducting legal due diligence on solar and wind projects and assessing approval and notification requirements for share and facility transfers"
+        },
+        {
+          "tr": "Lisanssız üretim tesislerinin tüketim tesisleriyle ilişkilendirilmesi, mahsuplaşma ve ihtiyaç fazlası elektriğin satışı konusunda danışmanlık",
+          "en": "Advising on unlicensed generation, including the matching of generation and consumption sites, netting arrangements and sales of surplus electricity"
+        },
+        {
+          "tr": "Şebekeye bağlantı ve sistem kullanım anlaşmalarının incelenmesi ve bu anlaşmalardan doğan hak ve yükümlülüklerin değerlendirilmesi",
+          "en": "Reviewing grid connection and system use agreements and advising on the parties’ rights and obligations"
+        },
+        {
+          "tr": "İkili elektrik alım satım anlaşmalarının ve uzun vadeli elektrik tedarik sözleşmelerinin hazırlanması ve müzakeresi",
+          "en": "Drafting and negotiating bilateral power purchase agreements and long-term electricity supply contracts"
+        },
+        {
+          "tr": "Dağıtım ve görevli tedarik şirketlerine tarife uygulamaları, hizmet kalitesi ve tüketici başvuruları konusunda danışmanlık",
+          "en": "Advising distribution companies and incumbent suppliers on applying regulated tariffs, meeting service quality standards and handling consumer complaints"
+        },
+        {
+          "tr": "Dağıtım ve tedarik şirketleri arasındaki bilgi paylaşımının ayrıştırma yükümlülükleri ve rekabet kuralları açısından incelenmesi",
+          "en": "Reviewing information sharing between electricity distributors and suppliers for compliance with unbundling requirements and competition law"
+        },
+        {
+          "tr": "Enerji Piyasaları İşletme A.Ş. (EPİAŞ) tarafından düzenlenen uzlaştırma bildirimlerine ve dengesizlik tutarlarına ilişkin itirazların hazırlanması ve takibi",
+          "en": "Challenging settlement statements issued by Energy Exchange Istanbul (EPİAŞ) and disputing imbalance charges on behalf of market participants"
+        },
+        {
+          "tr": "EPDK denetimlerinde hukuki destek, soruşturmalarda savunmaların hazırlanması ve idari yaptırımlara karşı iptal davalarının takibi",
+          "en": "Assisting clients during EMRA inspections, preparing defenses in investigations and challenging administrative sanctions in court"
+        },
+        {
+          "tr": "Elektrik kesintileri, hatalı faturalandırma ve sözleşmenin feshinden doğan uyuşmazlıklarda müvekkillerin arabuluculuk ve dava süreçlerinde temsili",
+          "en": "Representing clients in mediation and litigation over power outages, billing errors and contract termination"
         }
       ]
     }

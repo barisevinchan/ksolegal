@@ -196,7 +196,7 @@ export const practiceAreas = faaliyetAlanlari.areas as readonly PracticeArea[];
  * müşteri paragrafı düzelttiğinde kart metni sessizce eskir; türetince
  * ikisi kayamaz.
  *
- * Bölme ölçütü nokta + boşluktur. 14 alanın 27 paragrafında (13 alan × 2 +
+ * Bölme ölçütü nokta + boşluktur. 15 alanın 29 paragrafında (14 alan × 2 +
  * Göçmenlik Hukuku'nun tek paragrafı) cümle içi kısaltma noktası yoktur
  * (kontrol edildi) ve Türkçe çevirilerde de kullanılmaz — "vb.", "md." gibi
  * bir kısaltma girerse cümle erken kesilir. Nokta bulunamazsa metnin tamamı

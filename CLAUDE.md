@@ -150,6 +150,14 @@ alanlar "uzmanlık anlamına gelmemek kaydıyla … nötr bilgi" izniyle
 savunulabilir. Metnin dili nötr ve bilgilendiricidir — üstünlük iddiası,
 rakam, dava veya müvekkil örneği taraması **temiz** çıkmıştır. (24.08.2026)
 
+15. alan **Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri**'nin 10 maddelik
+Core Services listesi de aynı yapısal sapma kapsamındadır; kaynağı müşterinin
+`kaynak/icerik/KSO_Enerji_Hukuku_ve_Elektrik_Piyasasi_Duzenlemeleri_TR_EN.docx`
+dosyasıdır (TR ve EN birebir). Aynı tarama bu metinde de **temiz** çıktı
+("uzman", "lider", "deneyim", "başarı", rakam, dava/müvekkil örneği yok;
+"müvekkil/clients" yalnızca nötr bir sözcük olarak geçiyor, EPDK ve EPİAŞ
+düzenleyici kurumlardır). (15.12.2026)
+
 **15 — Yapısal sapma (Of Counsel kayıtları).** Egemen Işık ve Ertuğrul
 Doğan Erzengin `/ekibimiz` listesinin altında ayrı bir listede (ana gridle
 aynı 3 kolonlu düzen; 15.12.2026'ya kadar ortalı 2'li satırdı) ve
@@ -175,7 +183,7 @@ düzeltilir veya kayıtlar silinir. Baro görüşü alınması önerilir. (01.10
 
 ### 📌 Müşteriye sorulacak — karşılıksız Key Focus alanları
 
-`/ekibimiz/[slug]` sayfalarındaki Key Focus başlıklarından **ikisinin** 14'lük
+`/ekibimiz/[slug]` sayfalarındaki Key Focus başlıklarından **ikisinin** 15'lik
 faaliyet alanı listesinde karşılığı yok. Key Focus başlığı olarak yayında
 kalıyorlar, ancak bir alan sayfasına link vermiyorlar:
 
@@ -183,7 +191,6 @@ kalıyorlar, ancak bir alan sayfasına link vermiyorlar:
 |---|---|---|
 | Healthcare & Regulatory Law | Alper Örnek | "Regulatory" 7. alana düşüyor, **sağlık sektörü** (ruhsat, lisans, işletme uyumu) hiçbir alanda yok |
 | Sustainability & Environmental Regulation | Alper Örnek | Karbon Hukuku, ETS, çevresel uyum — tamamen karşılıksız |
-| Energy Law & Electricity Market Regulation (TR: Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri) | Türkan İrem Yalçın (Key Focus #1) | 14'lük alan listesinde enerji / elektrik piyasası alanı yok. Müşteri ayrıca `kaynak/icerik/KSO_Enerji_Hukuku_ve_Elektrik_Piyasasi_Duzenlemeleri_TR_EN.docx` göndermiş olabilir (henüz işlenmedi, repoda izlenmiyor). Alan **eklenmedi**; `practiceAreas` boş. (15.12.2026) |
 
 ~~Business Immigration & Citizenship (Berkay Koçak)~~ — 25.08.2026'da eklenen
 14. alan **Göçmenlik Hukuku / Immigration Law** (`content/faaliyet-alanlari.json`
@@ -191,11 +198,21 @@ kalıyorlar, ancak bir alan sayfasına link vermiyorlar:
 eklendi. Bu, kullanıcının doğrudan talimatıyla eklendi — 13/14 sorusuna
 verilen bir cevap değil, yalnızca bu tek Key Focus için nokta çözüm.
 
+~~Energy Law & Electricity Market Regulation (Türkan İrem Yalçın)~~ —
+15.12.2026'da eklenen 15. alan **Enerji Hukuku ve Elektrik Piyasası
+Düzenlemeleri / Energy Law and Electricity Market Regulation**
+(`content/faaliyet-alanlari.json` → `enerji-hukuku-ve-elektrik-piyasasi-duzenlemeleri`)
+bunu karşılıyor; Türkan İrem Yalçın'ın `practiceAreas` listesine eklendi.
+Kaynak müşterinin `*_Enerji_Hukuku_…_TR_EN.docx` dosyası ve alan, kullanıcının
+doğrudan talimatıyla eklendi; docx bu alan için yalnızca onu belirtiyor.
+Türkan'ın diğer Key Focus başlıkları (Commercial Law, Competition, Data
+Protection, Mediation) için `practiceAreas` bağlantısı **kurulmadı**.
+
 Not: bu değişiklikten önce sitede `cevre-ve-karbon-hukuku` adlı bir alan
 vardı ve müşteri PDF'i onu kapsamıyor; 13'lük listeye geçişte kalktı.
 
 Müşteri kalan iki alan için "eklensin mi?" sorusuna cevap verene kadar yeni
-alan **eklenmez**. (24.08.2026; 25.08.2026 güncellemesi)
+alan **eklenmez**. (24.08.2026; 25.08.2026 ve 15.12.2026 güncellemeleri)
 
 ---
 

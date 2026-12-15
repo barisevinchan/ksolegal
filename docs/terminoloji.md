@@ -1,16 +1,22 @@
 # Terminoloji — Faaliyet Alanları
 
 Kaynak: `kaynak/icerik/www.kso.av.tr tasarım.pdf` → "PRACTICE AREAS".
+15. alan (Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri) ise
+`kaynak/icerik/KSO_Enerji_Hukuku_ve_Elektrik_Piyasasi_Duzenlemeleri_TR_EN.docx`
+dosyasındandır (15.12.2026).
 
 **İngilizce sütun müşterinin kendi metnidir ve değiştirilmemiştir.** Tek
 düzeltme, PDF çıkarımında bozulan `tax` kelimesidir (13. alanda 7 yerde
 `ta` olarak çıkmıştı).
 
-**Türkçe sütun taslak çeviridir ve müşteri onayı beklemektedir.** Bu dosya
+**Türkçe sütun taslak çeviridir ve müşteri onayı beklemektedir** — 15. alan
+hariç: onun hem EN hem TR metni müşterinin kendi metnidir. Bu dosya
 onay içindir: müşteri iki dili yan yana görüp doğrudan
 `content/faaliyet-alanlari.json` üzerinden düzeltme isteyebilir.
 
-Kapsam: 13 başlık, 26 Overview paragrafı, 122 Core Services maddesi.
+Kapsam: 14 başlık (13 PDF + 1 docx), 28 Overview paragrafı, 132 Core Services
+maddesi. Numara 14 (Göçmenlik Hukuku) bu dosyada **yoktur**: o alan
+müşteri PDF'inde bulunmadığı için çeviri onay sürecine girmedi.
 
 ---
 
@@ -31,6 +37,7 @@ Kapsam: 13 başlık, 26 Overview paragrafı, 122 Core Services maddesi.
 | 11 | Real Estate and Construction Law | Gayrimenkul ve İnşaat Hukuku | `gayrimenkul-ve-insaat-hukuku`<br>`real-estate-and-construction-law` |
 | 12 | Mergers and Acquisitions | Birleşme ve Devralmalar | `birlesme-ve-devralmalar`<br>`mergers-and-acquisitions` |
 | 13 | Tax and Administrative Law | Vergi ve İdare Hukuku | `vergi-ve-idare-hukuku`<br>`tax-and-administrative-law` |
+| 15 | Energy Law and Electricity Market Regulation | Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri | `enerji-hukuku-ve-elektrik-piyasasi-duzenlemeleri`<br>`energy-law-and-electricity-market-regulation` |
 
 ### Başlıklarda karar gerektiren iki nokta
 
@@ -116,7 +123,8 @@ yapılır; kod değişmez.
 ## 3. Alan alan tam metin
 
 Her alanda `Overview` iki paragraf, ardından `Core Services` madde
-listesi. Sıra PDF'teki sırayla aynıdır.
+listesi. Sıra PDF'teki sırayla aynıdır; 15. alan docx kaynaklıdır ve sonda yer
+alır.
 
 ---
 
@@ -473,3 +481,35 @@ listesi. Sıra PDF'teki sırayla aynıdır.
 | Advising on public law implications of regulated business activities | Düzenlemeye tabi ticari faaliyetlerin kamu hukuku boyutu konusunda danışmanlık |
 | Supporting clients in dealings with public authorities | Kamu makamlarıyla yürütülen ilişkilerde müvekkillere destek |
 | Advising on administrative disputes arising from permits, licenses and regulatory decisions | İzinler, ruhsatlar ve düzenleyici kararlardan doğan idari uyuşmazlıklar konusunda danışmanlık |
+
+---
+
+### 15. Energy Law and Electricity Market Regulation — Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri
+
+`/enerji-hukuku-ve-elektrik-piyasasi-duzenlemeleri` · `/energy-law-and-electricity-market-regulation`
+
+Kaynak: `kaynak/icerik/KSO_Enerji_Hukuku_ve_Elektrik_Piyasasi_Duzenlemeleri_TR_EN.docx`
+(15.12.2026). **EN ve TR sütunlarının ikisi de müşterinin kendi metnidir**, taslak
+çeviri değildir. Alanda çalışan avukat: Türkan İrem Yalçın.
+
+#### Overview — Genel Bakış
+
+| EN | TR |
+|---|---|
+| We advise power producers, electricity distributors and suppliers, investors and industrial consumers on energy projects, electricity trading and regulatory compliance. We assess how changes in tariffs and regulations affect our clients’ existing contracts and day-to-day operations. | Elektrik üreticilerine, dağıtım ve tedarik şirketlerine, yatırımcılara ve sanayi kuruluşlarına enerji yatırımları, elektrik ticareti ve mevzuata uyum konularında danışmanlık veriyoruz. Tarife ve mevzuat değişikliklerinin müvekkillerimizin mevcut sözleşmelerini ve günlük faaliyetlerini nasıl etkilediğini değerlendiriyoruz. |
+| Before clients invest in renewable energy projects, we review land rights, permits and grid connection requirements. In long-term electricity supply agreements, we negotiate how prices are adjusted and which party bears the additional costs if actual consumption differs from the contracted volume. | Yenilenebilir enerji projelerinde arazi kullanım haklarını, izinleri ve şebekeye bağlantı koşullarını yatırım kararı öncesinde inceliyoruz. Uzun vadeli elektrik tedarik sözleşmelerinde fiyatın nasıl güncelleneceğini ve fiilî tüketimin taahhüt edilen miktardan sapması hâlinde ek maliyetleri hangi tarafın üstleneceğini müzakere ediyoruz. |
+
+#### Core Services — Temel Hizmetler
+
+| EN | TR |
+|---|---|
+| Assisting with applications to Türkiye’s Energy Market Regulatory Authority (EMRA) for preliminary licenses, licenses, license amendments and renewals | Enerji Piyasası Düzenleme Kurumu (EPDK) nezdinde önlisans ve lisans başvuruları ile lisans tadil ve yenileme işlemlerinin takibi |
+| Conducting legal due diligence on solar and wind projects and assessing approval and notification requirements for share and facility transfers | Güneş ve rüzgâr enerjisi projelerinde hukuki durum tespiti, pay ve tesis devirlerinde izin ve bildirim yükümlülüklerinin değerlendirilmesi |
+| Advising on unlicensed generation, including the matching of generation and consumption sites, netting arrangements and sales of surplus electricity | Lisanssız üretim tesislerinin tüketim tesisleriyle ilişkilendirilmesi, mahsuplaşma ve ihtiyaç fazlası elektriğin satışı konusunda danışmanlık |
+| Reviewing grid connection and system use agreements and advising on the parties’ rights and obligations | Şebekeye bağlantı ve sistem kullanım anlaşmalarının incelenmesi ve bu anlaşmalardan doğan hak ve yükümlülüklerin değerlendirilmesi |
+| Drafting and negotiating bilateral power purchase agreements and long-term electricity supply contracts | İkili elektrik alım satım anlaşmalarının ve uzun vadeli elektrik tedarik sözleşmelerinin hazırlanması ve müzakeresi |
+| Advising distribution companies and incumbent suppliers on applying regulated tariffs, meeting service quality standards and handling consumer complaints | Dağıtım ve görevli tedarik şirketlerine tarife uygulamaları, hizmet kalitesi ve tüketici başvuruları konusunda danışmanlık |
+| Reviewing information sharing between electricity distributors and suppliers for compliance with unbundling requirements and competition law | Dağıtım ve tedarik şirketleri arasındaki bilgi paylaşımının ayrıştırma yükümlülükleri ve rekabet kuralları açısından incelenmesi |
+| Challenging settlement statements issued by Energy Exchange Istanbul (EPİAŞ) and disputing imbalance charges on behalf of market participants | Enerji Piyasaları İşletme A.Ş. (EPİAŞ) tarafından düzenlenen uzlaştırma bildirimlerine ve dengesizlik tutarlarına ilişkin itirazların hazırlanması ve takibi |
+| Assisting clients during EMRA inspections, preparing defenses in investigations and challenging administrative sanctions in court | EPDK denetimlerinde hukuki destek, soruşturmalarda savunmaların hazırlanması ve idari yaptırımlara karşı iptal davalarının takibi |
+| Representing clients in mediation and litigation over power outages, billing errors and contract termination | Elektrik kesintileri, hatalı faturalandırma ve sözleşmenin feshinden doğan uyuşmazlıklarda müvekkillerin arabuluculuk ve dava süreçlerinde temsili |

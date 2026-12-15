@@ -347,7 +347,7 @@ Türkçe varsayılan, İngilizce ikinci dil. `next-intl`,
 
 ### 5.5 Faaliyet alanları listesi
 
-**14 kart.** Kırılımlar `/ekibimiz` ile aynı: mobilde 1, `sm` 2, `lg` 3 kolon.
+**15 kart.** Kırılımlar `/ekibimiz` ile aynı: mobilde 1, `sm` 2, `lg` 3 kolon.
 İki liste sayfası aynı ritmi paylaşır.
 
 Kart kutu değildir — `border-t` + başlık + özet. Zemin, gölge, çerçeve yok.
@@ -360,21 +360,26 @@ düzelttiğinde kart metni kayamaz.
 
 #### Eşit yükseklik: `sm:auto-rows-fr`
 
-14 kart 3 kolona 4 tam satır + son satırda iki kart olarak oturur.
+15 kart masaüstünde 3 kolona 5 tam satır olarak oturur (14 kartta son satırda
+iki kart kalıyordu); `sm`'de (2 kolon) son satırda tek kart kalır.
 Özet uzunluğu alanlar arasında 3–4 satır arasında değiştiği için satır
 bantları farklı yükseklikte kalıyordu. `grid-auto-rows: minmax(0, 1fr)`
 tüm satır izlerini en uzun satıra eşitler.
 
 Ölçüm (1280px viewport; container 1152px, liste alanı 1104px,
-3 × 336px kolon, 48px boşluk; 25.08.2026'da 14. kart eklenince tekrarlandı):
+3 × 336px kolon, 48px boşluk; 25.08.2026'da 14. kart, 15.12.2026'da 15. kart eklenince tekrarlandı):
 
 | Dil | Kart yüksekliği | Taşan kart |
 |---|---:|---:|
-| TR | 14 kartın hepsi **168px** | 0 |
-| EN | 14 kartın hepsi **192px** | 0 |
+| TR | 15 kartın hepsi **192px** | 0 |
+| EN | 15 kartın hepsi **192px** | 0 |
 
-Son satırdaki iki kart da 336px genişliğindedir — grid'de bu iki öğe kendi
-kolon izinde durur, **yatayda yayılmaz.** `flex-grow` kullanılmaz.
+TR satır yüksekliği 168px → 192px oldu: 15. kartın (Enerji Hukuku…) TR özeti
+184 karakterle 4 satıra çıkıyor, diğer TR kartlar en fazla 3 satır; eşitleme
+tüm satırları en uzuna çektiği için 15 kartın hepsi 24px uzadı (veri
+değiştirilmedi). Her kart 336px genişliğindedir; `sm`'de (2 kolon) tek kalan
+son kart kendi kolon izinde sola yaslı durur, **yatayda yayılmaz.**
+`flex-grow` kullanılmaz.
 
 **Mobilde uygulanmaz.** Tek kolonda yan yana kart olmadığı için
 eşitlemenin görsel karşılığı yoktur; yalnızca boşluk ve scroll üretirdi.
