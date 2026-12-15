@@ -162,7 +162,7 @@ olmadığı teyit edilmedi. **Egemen Işık'a 15.12.2026'da kullanıcı talimat�
 "Avukat / Attorney at Law" eklendi**, bkz. 22. Üçüncü Of Counsel kaydı Türkan
 İrem Yalçın'ın docx'inde "Avukat / Attorney at Law" unvanı **vardır**, bkz.
 16–21. Unvan sırası Egemen ve Ertuğrul'da "Danışman Akademisyen · Of Counsel"
-— kullanıcı talimatı; aynı sıra biyografi §1'in ilk cümlesinde de uygulandı: "Danışman Akademisyen (Of Counsel) olarak" / "serves as Academic Advisor (Of Counsel)", docx'ten bilinçli sapma), **eğitim yılları, tez ve kitap başlıkları, yayınevi,
+— kullanıcı talimatı), **eğitim yılları, tez ve kitap başlıkları, yayınevi,
 yurt dışı araştırma, yayın aşamasındaki eser, arabuluculuk ve spor hukuku
 eğitim sertifikaları**, "rigorous doctrinal analysis" / "kapsamlı akademik
 değerlendirme" gibi nitelemeler. Mevcut üç kişide eğitim yılı ve tez
