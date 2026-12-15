@@ -1,5 +1,5 @@
 {
-  "_note": "Veri kaynagi: kimlik ve egitim alanlari kaynak/Ortaklar Brosur/*.pdf; biyografi paragraflari (intro), Key Focus listeleri ve liste kartindaki practiceLabels ise kaynak/icerik/www.kso.av.tr tasarim.pdf 'OUR PEOPLE' bolumu. Ingilizce metin musterinin kendi metnidir ve DEGISTIRILMEDEN aktarilmistir; Turkce karsiliklar TASLAK CEVIRIDIR ve MUSTERI ONAYI BEKLEMEKTEDIR. PDF'te kaybolan fi/ff ligaturleri duzeltildi (nancial -> financial, nance -> finance). 'titles' unvan satirinin SIRALI anahtar listesidir; etiket metinleri messages/*.json -> Team.titles altindadir, burada tekrarlanmaz. Sicil alanlari (TBB/baro sicil no, bagli oldugu baro, meslege baslama tarihi) ve egitim yili + tez basligi alanlari kullanici talimatiyla TAMAMEN KALDIRILDI; yeniden eklenmeyecek. UYARI: musteri metni CLAUDE.md 'ASLA uretme' listesiyle bes noktada cakisiyor (Berkay 'established experience'; Huseyin 'leading counsel' ve Key Focus 'Leading'; Alper 'procedural expertise' ve Key Focus 'specialist'). Kullanicinin acik talimatiyla aynen uygulandi, degistirmeden once ona danisilmalidir. academicTitle 'MSc' de ayni kapsamdadir: Finansal Ekonomi yuksek lisansidir, hukuk alaninda degildir. Bos string = veri yok; uydurulmadi, ilgili bolum render edilmez. 01.10.2026: Egemen Isik ve Ertugrul Dogan Erzengin (Of Counsel, 'counsel': true) eklendi; metinler kaynak/Ortaklar Brosur/*_TR_EN_KSO_Terminology.docx dosyalarindan birebir (TR+EN, musteri metni) aktarildi. Bu iki kayitta TBB kapsaminda isaretlenen ifadeler (uzmanlik/expertise, uzman/specialist arabuluculuk egitimi, kamu gorevi, gecmis istihdam, yayin/tez/egitim yili) degistirilmeden yayindadir; baro gorusu onerilir. 'honorific' onek unvandir (displayName'de adin onune eklenir).",
+  "_note": "Veri kaynagi: kimlik ve egitim alanlari kaynak/Ortaklar Brosur/*.pdf; biyografi paragraflari (intro), Key Focus listeleri ve liste kartindaki practiceLabels ise kaynak/icerik/www.kso.av.tr tasarim.pdf 'OUR PEOPLE' bolumu. Ingilizce metin musterinin kendi metnidir ve DEGISTIRILMEDEN aktarilmistir; Turkce karsiliklar TASLAK CEVIRIDIR ve MUSTERI ONAYI BEKLEMEKTEDIR. PDF'te kaybolan fi/ff ligaturleri duzeltildi (nancial -> financial, nance -> finance). 'titles' unvan satirinin SIRALI anahtar listesidir; etiket metinleri messages/*.json -> Team.titles altindadir, burada tekrarlanmaz. Sicil alanlari (TBB/baro sicil no, bagli oldugu baro, meslege baslama tarihi) ve egitim yili + tez basligi alanlari kullanici talimatiyla TAMAMEN KALDIRILDI; yeniden eklenmeyecek. UYARI: musteri metni CLAUDE.md 'ASLA uretme' listesiyle bes noktada cakisiyor (Berkay 'established experience'; Huseyin 'leading counsel' ve Key Focus 'Leading'; Alper 'procedural expertise' ve Key Focus 'specialist'). Kullanicinin acik talimatiyla aynen uygulandi, degistirmeden once ona danisilmalidir. academicTitle 'MSc' de ayni kapsamdadir: Finansal Ekonomi yuksek lisansidir, hukuk alaninda degildir. Bos string = veri yok; uydurulmadi, ilgili bolum render edilmez. 01.10.2026: Egemen Isik ve Ertugrul Dogan Erzengin (Of Counsel, 'counsel': true) eklendi; metinler kaynak/Ortaklar Brosur/*_TR_EN_KSO_Terminology.docx dosyalarindan birebir (TR+EN, musteri metni) aktarildi. Bu iki kayitta TBB kapsaminda isaretlenen ifadeler (uzmanlik/expertise, uzman/specialist arabuluculuk egitimi, kamu gorevi, gecmis istihdam, yayin/tez/egitim yili) degistirilmeden yayindadir; baro gorusu onerilir. 'honorific' onek unvandir (displayName'de adin onune eklenir). 15.12.2026: Turkan Irem Yalcin (Of Counsel, 'counsel': true, unvan anahtari 'mediatorRegistered') eklendi; metinler kaynak/Ortaklar Brosur/Turkan_Irem_Yalcin_Biyografi_TR_EN.docx dosyasindan birebir (TR+EN, musteri metni) script ile aktarildi; docx'teki egitim yillari (2019, 2013) alinmadi, iletisim bilgisi docx'te yoktur (bos). Bu kayitta TBB kapsaminda isaretlenen ifadeler (gecmis isverenler ve sirket adlari, 'experience also covers', tez/kitap/yayinevi, 'since 2022', EN 'Expert Mediator' unvani) degistirilmeden yayindadir; bkz. CLAUDE.md sapma 16-21; baro gorusu onerilir.",
   "lawyers": [
     {
       "slug": "berkay-kocak",
@@ -618,6 +618,127 @@
         "phone": "",
         "kep": "",
         "linkedin": "https://tr.linkedin.com/in/ertu%C4%9Frul-do%C4%9Fan-erzengin-243924155"
+      }
+    },
+    {
+      "slug": "turkan-irem-yalcin",
+      "name": "Türkan İrem Yalçın",
+      "photo": "/ekip/turkan-irem-yalcin.jpg",
+      "academicTitle": "LL.M.",
+      "counsel": true,
+      "titles": [
+        "attorney",
+        "mediatorRegistered",
+        "counsel"
+      ],
+      "practiceLabels": [],
+      "intro": [
+        {
+          "tr": "Türkan İrem, şirketlere enerji hukuku, rekabet hukuku, kişisel verilerin korunması ve kurumsal uyum alanlarında danışmanlık vermektedir. Selçuk Üniversitesi Hukuk Fakültesinden mezun olmuş, aynı üniversitede özel hukuk alanında yüksek lisansını tamamlamıştır. Elektrik Enerjisi Satış Sözleşmeleri başlıklı yüksek lisans tezi, 2022 yılında Yetkin Yayınları tarafından kitap olarak yayımlanmıştır.",
+          "en": "Türkan İrem advises companies on energy law and regulation, competition law, data protection and corporate compliance. She holds an LL.B. and an LL.M. in Private Law from Selçuk University. Her master’s thesis, Elektrik Enerjisi Satış Sözleşmeleri (Electricity Supply Agreements), was published as a book by Yetkin Publishing in 2022."
+        },
+        {
+          "tr": "Mesleğe 2014 yılında başlayan Türkan İrem, Meram Elektrik Dağıtım A.Ş. (MEDAŞ) ve Enerjisa bünyesinde çalışmıştır. Enerjisa’nın regülasyon ve uyum ekibinde Başkent EDAŞ, AYEDAŞ ve Toroslar EDAŞ’a hukuki danışmanlık vermiştir.",
+          "en": "She began practising law in 2014 and has held in-house roles at Meram Elektrik Dağıtım A.Ş. (MEDAŞ) and Enerjisa. At Enerjisa, she was part of the legal team advising Başkent EDAŞ, AYEDAŞ and Toroslar EDAŞ on regulatory and compliance matters."
+        },
+        {
+          "tr": "Elektrik piyasası mevzuatının uygulanması ve tarife düzenlemeleri konusunda hukuki görüşler hazırlamış, idari uyuşmazlıklarda ve Enerji Piyasası Düzenleme Kurumu (EPDK) ile diğer kamu kurumları nezdindeki süreçlerde görev almıştır.",
+          "en": "She has prepared legal opinions on the application of electricity market legislation and tariff rules. Her experience also covers administrative disputes and proceedings before Türkiye’s Energy Market Regulatory Authority (EMRA) and other public authorities."
+        },
+        {
+          "tr": "Uluslararası enerji hukuku ve politikaları ile çevre hukuku alanlarında da çalışmalar yürütmektedir. Küresel iklim politikalarının ve iklim değişikliğine ilişkin düzenlemelerin şirket faaliyetlerine etkilerini değerlendirmektedir. Çalışmaları ayrıca kurumsal sürdürülebilirlik, çevresel, sosyal ve yönetişim (ESG) kriterleri ile iklim yönetişimini kapsamaktadır.",
+          "en": "Her practice extends to international energy law and policy as well as environmental law. She assesses how global climate policy and climate change regulations affect business operations. Her work also covers corporate sustainability, environmental, social and governance (ESG) criteria and climate governance."
+        },
+        {
+          "tr": "Türkan İrem, şirketlerin ticari faaliyetlerini ve piyasa uygulamalarını rekabet hukuku açısından değerlendirmektedir. KVKK ve GDPR kapsamındaki çalışmaları, müşteri ve çalışan verileri ile özel nitelikli kişisel verilerin işlenmesini ve yurt dışına veri aktarımını kapsamaktadır. Ayrıca internet siteleri ve dijital platformlardaki aydınlatma ve açık rıza süreçlerine ilişkin danışmanlık vermektedir.",
+          "en": "Türkan İrem assesses the competition law implications of companies’ commercial activities and market practices. Her work under Türkiye’s Personal Data Protection Law (KVKK) and the EU General Data Protection Regulation (GDPR) covers customer and employee data, special categories of personal data and cross-border transfers. She also advises on privacy notices and consent mechanisms for websites and digital platforms."
+        },
+        {
+          "tr": "Siber güvenlik, veri yönetişimi ve ISO/IEC 27001 standardına dayalı bilgi güvenliği yönetim sistemleri üzerine de çalışmaktadır. Dijital dönüşümün ve yapay zekâya ilişkin düzenlemelerin kişisel verilerin korunması ve kurumsal uyum açısından doğurduğu hukuki sonuçları incelemektedir.",
+          "en": "Her work also covers cybersecurity, data governance and information security management systems based on ISO/IEC 27001. She examines the data protection and compliance implications of digital transformation and artificial intelligence regulation."
+        }
+      ],
+      "keyFocus": [
+        {
+          "title": {
+            "tr": "Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri",
+            "en": "Energy Law & Electricity Market Regulation"
+          },
+          "description": {
+            "tr": "Elektrik dağıtımı, tarife düzenlemeleri, yenilenebilir enerji ve enerji dönüşümü",
+            "en": "Electricity distribution, tariff regulation, renewable energy and the energy transition"
+          }
+        },
+        {
+          "title": {
+            "tr": "Ticaret Hukuku ve Sözleşmeler",
+            "en": "Commercial Law & Contracts"
+          },
+          "description": {
+            "tr": "Elektrik enerjisi satış sözleşmeleri ve diğer ticari sözleşmeler",
+            "en": "Electricity supply agreements and other commercial contracts"
+          }
+        },
+        {
+          "title": {
+            "tr": "Rekabet Hukuku ve Kurumsal Uyum",
+            "en": "Competition Law & Corporate Compliance"
+          },
+          "description": {
+            "tr": "Rekabet kurallarının şirket faaliyetlerine etkisi ve mevzuata uyum stratejileri",
+            "en": "Competition rules affecting business operations and regulatory compliance strategies"
+          }
+        },
+        {
+          "title": {
+            "tr": "Kişisel Verilerin Korunması",
+            "en": "Data Protection"
+          },
+          "description": {
+            "tr": "Veri sorumlularının yükümlülükleri, kişisel verilerin işlenmesi ve yurt dışına aktarılması",
+            "en": "Data controllers’ obligations, processing of personal data and cross-border transfers"
+          }
+        },
+        {
+          "title": {
+            "tr": "Arabuluculuk ve Uyuşmazlık Çözümü",
+            "en": "Mediation & Dispute Resolution"
+          },
+          "description": {
+            "tr": "2022 yılından bu yana ticaret, iş, tüketici ve enerji hukuku alanlarında arabuluculuk",
+            "en": "Accredited mediator in commercial, employment, consumer and energy disputes since 2022"
+          }
+        }
+      ],
+      "education": [
+        {
+          "institution": {
+            "tr": "Selçuk Üniversitesi",
+            "en": "Selçuk University"
+          },
+          "degree": {
+            "tr": "Özel Hukuk Yüksek Lisansı (LL.M.)",
+            "en": "LL.M. in Private Law"
+          }
+        },
+        {
+          "institution": {
+            "tr": "Selçuk Üniversitesi",
+            "en": "Selçuk University"
+          },
+          "degree": {
+            "tr": "Hukuk Lisansı (LL.B.)",
+            "en": "LL.B. in Law"
+          }
+        }
+      ],
+      "practiceAreas": [],
+      "languages": [],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "kep": "",
+        "linkedin": ""
       }
     }
   ]

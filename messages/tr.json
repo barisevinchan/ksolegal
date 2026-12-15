@@ -75,6 +75,7 @@
     "titles": {
       "attorney": "Avukat",
       "mediator": "Uzman Arabulucu",
+      "mediatorRegistered": "Arabulucu",
       "partner": "Ortak",
       "counsel": "Of Counsel",
       "academicAdvisor": "Danışman Akademisyen"

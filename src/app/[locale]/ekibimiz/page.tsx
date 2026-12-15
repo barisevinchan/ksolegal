@@ -50,8 +50,8 @@ export default async function TeamPage({
 
   const t = await getTranslations("Team");
 
-  const renderCard = (lawyer: Lawyer, className?: string) => (
-    <li key={lawyer.slug} className={className}>
+  const renderCard = (lawyer: Lawyer) => (
+    <li key={lawyer.slug}>
       <article>
         <Link
           href={{
@@ -78,6 +78,7 @@ export default async function TeamPage({
           {titleLine(lawyer, {
             attorney: t("titles.attorney"),
             mediator: t("titles.mediator"),
+            mediatorRegistered: t("titles.mediatorRegistered"),
             partner: t("titles.partner"),
             counsel: t("titles.counsel"),
             academicAdvisor: t("titles.academicAdvisor"),
@@ -108,22 +109,15 @@ export default async function TeamPage({
           )}
         </ul>
 
-        {/* Of Counsel: ana grid'in altında, yatayda ortalı. 6 kolonlu grid'de
-            `col-span-2` genişliği (W−2g)/3'tür — üstteki 3 kolonlu gridle
-            BİREBİR aynı kart boyutu; 2. ve 4. kolondan başlamak iki kartı
-            tam ortalar. Negatif üst boşluk, üst listenin alt padding'ini
+        {/* Of Counsel: ana grid'in altında, ONUNLA AYNI kolon düzeni
+            (mobil 1, sm 2, lg 3) — kartlar üstteki sıralarla aynı kolon
+            çizgilerinde ve aynı boyuttadır. Sıra `avukatlar.json` dizi
+            sırasıdır. Negatif üst boşluk, üst listenin alt padding'ini
             satır aralığına (48px) indirir. */}
-        <ul className="-mt-4 grid gap-12 pb-16 sm:grid-cols-2 md:-mt-12 md:pb-24 lg:grid-cols-6">
+        <ul className="-mt-4 grid gap-12 pb-16 sm:grid-cols-2 md:-mt-12 md:pb-24 lg:grid-cols-3">
           {lawyers
             .filter((lawyer) => lawyer.counsel)
-            .map((lawyer, index) =>
-              renderCard(
-                lawyer,
-                index === 0
-                  ? "lg:col-span-2 lg:col-start-2"
-                  : "lg:col-span-2 lg:col-start-4",
-              ),
-            )}
+            .map((lawyer) => renderCard(lawyer))}
         </ul>
       </Container>
     </>

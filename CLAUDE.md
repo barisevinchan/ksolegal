@@ -122,6 +122,12 @@ kod değişmez.
 | 12 | `content/avukatlar.json` → Egemen Işık, biyografi §5 | "**uzman** arabuluculuk eğitimleri" | "**specialist** mediation training" | "uzman/specialist" yasağı; istisna kapsamı dışında. Kişi "Uzman Arabulucu" unvanını **taşımıyor** | 01.10.2026 |
 | 13 | `content/avukatlar.json` → Egemen Işık §1, Ertuğrul Doğan Erzengin §1 | "Marmara Üniversitesi … **Dr. Öğr. Üyesi** / **Araştırma Görevlisi** olarak görev yapmaktadır" | "Assistant Professor / Research Assistant … at Marmara University" | "Geçmiş veya mevcut kamu görevi" yasağı — devlet üniversitesi kadrosu. Akademik unvan (Dr./Ph.D.) izinli; görev yeri ve kadro ayrı mesele | 01.10.2026 |
 | 14 | `content/avukatlar.json` → Ertuğrul Doğan Erzengin, biyografi §2 | "çok uluslu bir bankanın genel müdürlük hukuk departmanında hukuki **deneyim kazanmıştır**" | "gained legal experience in the head-office legal department of a multinational bank" | Geçmiş istihdam / kurumsal referans ve deneyim vurgusu; kapalı listede karşılığı yok. 5 ve 8 numaralı sapmalarla aynı sınıf | 01.10.2026 |
+| 16 | `content/avukatlar.json` → Türkan İrem Yalçın, unvan satırı (`Team.titles.mediatorRegistered`) | "Avukat · **Arabulucu** · Of Counsel" | "Attorney at Law · **Expert Mediator** · Of Counsel" | "expert" yasağı. İki dil **uyuşmuyor**: müşteri docx'inde TR "Arabulucu", EN "Expert Mediator". "Onaylanmış istisna" bu kişi için **alınmadı** (yalnızca Berkay Koçak ve Alper Örnek'in "mediator" etiketi için geçerli); bu yüzden mevcut `Team.titles.mediator` anahtarı kullanılmadı, ayrı `mediatorRegistered` etiketi açıldı | 15.12.2026 |
+| 17 | `content/avukatlar.json` → Türkan İrem Yalçın, biyografi §2 | "Meram Elektrik Dağıtım A.Ş. (MEDAŞ) ve Enerjisa bünyesinde çalışmıştır. Enerjisa'nın regülasyon ve uyum ekibinde Başkent EDAŞ, AYEDAŞ ve Toroslar EDAŞ'a hukuki danışmanlık vermiştir" | "has held in-house roles at Meram Elektrik Dağıtım A.Ş. (MEDAŞ) and Enerjisa … advising Başkent EDAŞ, AYEDAŞ and Toroslar EDAŞ" | Geçmiş işverenler (geçmiş istihdam) **ve** hukuki danışmanlık verilen şirketlerin adları — müvekkil / referans listesi yasağı. 14 numaralı sapmadan daha açık: kurum adları verilmiş | 15.12.2026 |
+| 18 | `content/avukatlar.json` → Türkan İrem Yalçın, biyografi §3 | "idari uyuşmazlıklarda ve EPDK … nezdindeki süreçlerde görev almıştır" | "**Her experience** also covers administrative disputes and proceedings before … (EMRA)" | Deneyim vurgusu; kapalı listede karşılığı yok. 5, 8 ve 14 numaralı sapmalarla aynı sınıf (TR metinde "deneyim" kelimesi yok, yalnızca EN'de) | 15.12.2026 |
+| 19 | `content/avukatlar.json` → Türkan İrem Yalçın, biyografi §1 | "Elektrik Enerjisi Satış Sözleşmeleri başlıklı yüksek lisans tezi, 2022 yılında Yetkin Yayınları tarafından kitap olarak yayımlanmıştır" | "Her master's thesis, *Elektrik Enerjisi Satış Sözleşmeleri* …, was published as a book by Yetkin Publishing in 2022" | Tez başlığı, kitap, yayınevi ve yayın yılı; "İzin verilen içerik" kapalı listesinde karşılığı yok. Mevcut üç ortakta tez başlığı kullanıcı talimatıyla kaldırılmıştı (tutarsızlık, bkz. 15) | 15.12.2026 |
+| 20 | `content/avukatlar.json` → Türkan İrem Yalçın, Key Focus #5 | "2022 yılından bu yana ticaret, iş, tüketici ve enerji hukuku alanlarında arabuluculuk" | "**Accredited** mediator in commercial, employment, consumer and energy disputes since 2022" | Yıl bilgisi ve arabuluculuk faaliyeti kapalı listede yok; "Accredited" ifadesinin TR metinde karşılığı **yok** (iki dil uyuşmuyor). 16 numaralı unvanla birlikte okunmalı | 15.12.2026 |
+| 21 | `content/avukatlar.json` → Türkan İrem Yalçın, biyografi §2 | "**Mesleğe 2014 yılında başlayan** Türkan İrem" | "She **began practising law in 2014**" | Mesleğe başlama tarihi "İzin verilen içerik" listesinde **vardır**; ancak diğer üç kişide bu bilgi (sicil bölümüyle birlikte) kullanıcı talimatıyla **kaldırılmıştı**. Yasak değil, tutarsızlık. Müşteri metni olduğu için değiştirilmedi | 15.12.2026 |
 
 **7 — Yapısal sapma.** "İzin verilen içerik" listesi kapalıdır ve içinde
 **biyografi paragrafı** ile **Key Focus listesi** yoktur; her ikisi de
@@ -144,13 +150,15 @@ savunulabilir. Metnin dili nötr ve bilgilendiricidir — üstünlük iddiası,
 rakam, dava veya müvekkil örneği taraması **temiz** çıkmıştır. (24.08.2026)
 
 **15 — Yapısal sapma (Of Counsel kayıtları).** Egemen Işık ve Ertuğrul
-Doğan Erzengin `/ekibimiz` listesinin altında ayrı, ortalı bir satırda ve
+Doğan Erzengin `/ekibimiz` listesinin altında ayrı bir listede (ana gridle
+aynı 3 kolonlu düzen; 15.12.2026'ya kadar ortalı 2'li satırdı) ve
 `/ekibimiz/[slug]` sayfalarıyla yayındadır (`counsel: true`). Metinler
 müşterinin `*_TR_EN_KSO_Terminology.docx` dosyalarından **birebir** alındı.
 "İzin verilen içerik" kapalı listesinde şunların karşılığı yoktur:
-**Of Counsel / Danışman Akademisyen** unvanı (ve bu kişilerde "Avukat /
+**Of Counsel / Danışman Akademisyen** unvanı (ve bu **iki** kişide "Avukat /
 Attorney at Law" ibaresi **yok** — baroya kayıtlı avukat olup olmadıkları
-teyit edilmedi), **eğitim yılları, tez ve kitap başlıkları, yayınevi,
+teyit edilmedi; üçüncü Of Counsel kaydı Türkan İrem Yalçın'ın docx'inde
+"Avukat / Attorney at Law" unvanı **vardır**, bkz. 16–21), **eğitim yılları, tez ve kitap başlıkları, yayınevi,
 yurt dışı araştırma, yayın aşamasındaki eser, arabuluculuk ve spor hukuku
 eğitim sertifikaları**, "rigorous doctrinal analysis" / "kapsamlı akademik
 değerlendirme" gibi nitelemeler. Mevcut üç kişide eğitim yılı ve tez
@@ -171,6 +179,7 @@ kalıyorlar, ancak bir alan sayfasına link vermiyorlar:
 |---|---|---|
 | Healthcare & Regulatory Law | Alper Örnek | "Regulatory" 7. alana düşüyor, **sağlık sektörü** (ruhsat, lisans, işletme uyumu) hiçbir alanda yok |
 | Sustainability & Environmental Regulation | Alper Örnek | Karbon Hukuku, ETS, çevresel uyum — tamamen karşılıksız |
+| Energy Law & Electricity Market Regulation (TR: Enerji Hukuku ve Elektrik Piyasası Düzenlemeleri) | Türkan İrem Yalçın (Key Focus #1) | 14'lük alan listesinde enerji / elektrik piyasası alanı yok. Müşteri ayrıca `kaynak/icerik/KSO_Enerji_Hukuku_ve_Elektrik_Piyasasi_Duzenlemeleri_TR_EN.docx` göndermiş olabilir (henüz işlenmedi, repoda izlenmiyor). Alan **eklenmedi**; `practiceAreas` boş. (15.12.2026) |
 
 ~~Business Immigration & Citizenship (Berkay Koçak)~~ — 25.08.2026'da eklenen
 14. alan **Göçmenlik Hukuku / Immigration Law** (`content/faaliyet-alanlari.json`
@@ -557,7 +566,7 @@ her bilgi siteye konulamaz.
 ```
 /                         Ana sayfa — sade, tek ekran, üç yönlendirme
 /biz-kimiz                Büro tanıtımı
-/ekibimiz                 3 avukat kartı + altında ortalı 2 Of Counsel kartı (izin verilen alanlarla sınırlı; bkz. sapma 11–15)
+/ekibimiz                 3 avukat kartı + altında 3 Of Counsel kartı, aynı 3 kolonlu grid (izin verilen alanlarla sınırlı; bkz. sapma 11–21)
 /ekibimiz/[slug]          Avukat detay
 /faaliyet-alanlari        Alan listesi
 /faaliyet-alanlari/[slug] Alan detayı — nötr, bilgilendirici dil

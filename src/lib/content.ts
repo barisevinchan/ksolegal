@@ -51,10 +51,15 @@ export type Education = {
  * ⚠️ `mediator` etiketi CLAUDE.md'deki "Uzman Arabulucu" istisnasına
  * tabidir. Geri alınırsa YALNIZCA `Team.titles.mediator` değeri
  * "Arabulucu" / "Mediator" olarak değiştirilir; buradaki veri durur.
+ *
+ * `mediatorRegistered` "Uzman Arabulucu" istisnası kapsamında DEĞİLDİR:
+ * TR etiketi "Arabulucu", EN etiketi müşteri metnindeki "Expert Mediator"
+ * (iki dil uyuşmuyor — bkz. CLAUDE.md sapma 16).
  */
 export type TitleKey =
   | "attorney"
   | "mediator"
+  | "mediatorRegistered"
   | "partner"
   | "counsel"
   | "academicAdvisor";
@@ -87,8 +92,9 @@ export type Lawyer = {
    */
   honorific?: L10n;
   /**
-   * Of Counsel kayıtları: `/ekibimiz` listesinde üç kişilik ana gridin
-   * ALTINDA, ortalı ayrı bir satırda gösterilir.
+   * Of Counsel kayıtları: `/ekibimiz` listesinde ortakların ana gridinin
+   * ALTINDA, aynı kolon düzeniyle (mobil 1, sm 2, lg 3) ayrı bir listede
+   * gösterilir; sıra `avukatlar.json` dizi sırasıdır.
    */
   counsel?: boolean;
   /** Unvan satırının sırası — bkz. `TitleKey`. */

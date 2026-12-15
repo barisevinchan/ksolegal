@@ -144,6 +144,7 @@ export default async function TeamMemberPage({
               {titleLine(lawyer, {
                 attorney: t("titles.attorney"),
                 mediator: t("titles.mediator"),
+                mediatorRegistered: t("titles.mediatorRegistered"),
                 partner: t("titles.partner"),
                 counsel: t("titles.counsel"),
                 academicAdvisor: t("titles.academicAdvisor"),

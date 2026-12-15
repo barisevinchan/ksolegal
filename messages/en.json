@@ -75,6 +75,7 @@
     "titles": {
       "attorney": "Attorney at Law",
       "mediator": "Expert Mediator",
+      "mediatorRegistered": "Expert Mediator",
       "partner": "Partner",
       "counsel": "Of Counsel",
       "academicAdvisor": "Academic Advisor"
