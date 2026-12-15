@@ -128,7 +128,7 @@ kod değişmez.
 | 19 | `content/avukatlar.json` → Türkan İrem Yalçın, biyografi §1 | "Elektrik Enerjisi Satış Sözleşmeleri başlıklı yüksek lisans tezi, 2022 yılında Yetkin Yayınları tarafından kitap olarak yayımlanmıştır" | "Her master’s thesis, Electricity Supply Agreements, was published as a book by Yetkin Publishing in 2022" (docx'teki Türkçe tez adı kullanıcı talimatıyla **EN metinden çıkarıldı**, İngilizce hali kaldı — docx'ten bilinçli sapma; TR metinde Türkçe tez adı durur) | Tez başlığı (TR'de), kitap, yayınevi ve yayın yılı; "İzin verilen içerik" kapalı listesinde karşılığı yok. Mevcut üç ortakta tez başlığı kullanıcı talimatıyla kaldırılmıştı (tutarsızlık, bkz. 15) | 15.12.2026 |
 | 20 | `content/avukatlar.json` → Türkan İrem Yalçın, Key Focus #5 | "2022 yılından bu yana ticaret, iş, tüketici ve enerji hukuku alanlarında arabuluculuk" | "**Accredited** mediator in commercial, employment, consumer and energy disputes since 2022" | Yıl bilgisi ve arabuluculuk faaliyeti kapalı listede yok; "Accredited" ifadesinin TR metinde karşılığı **yok** (iki dil uyuşmuyor). 16 numaralı unvanla birlikte okunmalı | 15.12.2026 |
 | 21 | `content/avukatlar.json` → Türkan İrem Yalçın, biyografi §2 | "**Mesleğe 2014 yılında başlayan** Türkan İrem" | "She **began practising law in 2014**" | Mesleğe başlama tarihi "İzin verilen içerik" listesinde **vardır**; ancak diğer üç kişide bu bilgi (sicil bölümüyle birlikte) kullanıcı talimatıyla **kaldırılmıştı**. Yasak değil, tutarsızlık. Müşteri metni olduğu için değiştirilmedi | 15.12.2026 |
-| 22 | `content/avukatlar.json` → Egemen Işık, `titles` (unvan satırı) | "Avukat · Danışman Akademisyen · Of Counsel" | "Attorney at Law · Academic Advisor · Of Counsel" | "Avukat / Attorney at Law" **müşteri metninde yoktu**; kullanıcı talimatıyla eklendi. Kişi Marmara Üniversitesi'nde Dr. Öğr. Üyesi (bkz. 13) — baroya kayıtlı avukat olup olmadığı **teyit edilmedi**; yanlış beyan disiplin riski taşır. Baro kaydı doğrulanmadan yayında tutulması önerilmez. Geri alınırsa `titles` içinden `"attorney"` çıkarılır | 15.12.2026 |
+| 22 | `content/avukatlar.json` → Egemen Işık, `titles` (unvan satırı) | "Avukat · Akademik Danışman · Of Counsel" | "Attorney at Law · Academic Advisor · Of Counsel" | "Avukat / Attorney at Law" **müşteri metninde yoktu**; kullanıcı talimatıyla eklendi. Kişi Marmara Üniversitesi'nde Dr. Öğr. Üyesi (bkz. 13) — baroya kayıtlı avukat olup olmadığı **teyit edilmedi**; yanlış beyan disiplin riski taşır. Baro kaydı doğrulanmadan yayında tutulması önerilmez. Geri alınırsa `titles` içinden `"attorney"` çıkarılır | 15.12.2026 |
 
 **7 — Yapısal sapma.** "İzin verilen içerik" listesi kapalıdır ve içinde
 **biyografi paragrafı** ile **Key Focus listesi** yoktur; her ikisi de
@@ -164,12 +164,12 @@ aynı 3 kolonlu düzen; 15.12.2026'ya kadar ortalı 2'li satırdı) ve
 `/ekibimiz/[slug]` sayfalarıyla yayındadır (`counsel: true`). Metinler
 müşterinin `*_TR_EN_KSO_Terminology.docx` dosyalarından **birebir** alındı.
 "İzin verilen içerik" kapalı listesinde şunların karşılığı yoktur:
-**Of Counsel / Danışman Akademisyen** unvanı (Ertuğrul Doğan Erzengin'de
+**Of Counsel / Akademik Danışman** unvanı (Ertuğrul Doğan Erzengin'de
 "Avukat / Attorney at Law" ibaresi **yok** — baroya kayıtlı avukat olup
 olmadığı teyit edilmedi. **Egemen Işık'a 15.12.2026'da kullanıcı talimatıyla
 "Avukat / Attorney at Law" eklendi**, bkz. 22. Üçüncü Of Counsel kaydı Türkan
 İrem Yalçın'ın docx'inde "Avukat / Attorney at Law" unvanı **vardır**, bkz.
-16–21. Unvan sırası Egemen ve Ertuğrul'da "Danışman Akademisyen · Of Counsel"
+16–21. Unvan sırası Egemen ve Ertuğrul'da "Akademik Danışman · Of Counsel"
 — kullanıcı talimatı), **eğitim yılları, tez ve kitap başlıkları, yayınevi,
 yurt dışı araştırma, yayın aşamasındaki eser, arabuluculuk ve spor hukuku
 eğitim sertifikaları**, "rigorous doctrinal analysis" / "kapsamlı akademik
@@ -178,6 +178,12 @@ başlığı kullanıcı talimatıyla **kaldırılmıştı**; bu iki kayıtta yay
 (tutarsızlık). 11–14 numaralı satırlar bu kayıtların yasaklı ifadeleridir.
 Geri alınırsa yalnızca `content/avukatlar.json` içindeki ilgili metin
 düzeltilir veya kayıtlar silinir. Baro görüşü alınması önerilir. (01.10.2026)
+
+**15 için ek (15.12.2026) — "Akademik Danışman".** Müşteri docx'lerindeki TR unvan
+"Danışman Akademisyen" kullanıcı talimatıyla **"Akademik Danışman"** olarak
+değiştirildi (unvan satırı etiketi `Team.titles.academicAdvisor` ve Egemen Işık /
+Ertuğrul Doğan Erzengin biyografi §1). TR metin bu noktada müşteri docx'inden
+bilinçli olarak sapar; EN "Academic Advisor" değişmedi.
 
 **15 için ek (15.12.2026) — çalışma alanı etiketleri.** Bugünden itibaren Egemen
 Işık, Ertuğrul Doğan Erzengin ve Türkan İrem Yalçın'ın `/ekibimiz` kartında da
