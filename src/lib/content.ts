@@ -100,7 +100,9 @@ export type Lawyer = {
   /** Unvan satırının sırası — bkz. `TitleKey`. */
   titles: TitleKey[];
   /**
-   * Liste kartındaki tanıtım etiketleri. Serbest metindir ve faaliyet
+   * Liste kartındaki tanıtım etiketleri (ortaklarda müşteri PDF'inden,
+   * Of Counsel kayıtlarında kendi `keyFocus` başlıklarından kısaltılarak
+   * türetilmiş — müşteri metni değil). Serbest metindir ve faaliyet
    * alanı sayfalarına LİNK DEĞİLDİR — "Mediation", "Regulatory" gibi
    * bazı başlıkların sitede karşılık gelen alan sayfası yok. Gerçek
    * çapraz linkler detay sayfasındaki `practiceAreas` bölümünden gelir.

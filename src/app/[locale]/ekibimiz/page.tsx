@@ -34,8 +34,11 @@ export async function generateMetadata({
 /**
  * Fotoğraflı 3'lü grid: masaüstünde 3, tablette 2, mobilde 1 kolon.
  *
- * Etiketler müşteri PDF'indeki ("OUR PEOPLE" / ilk kısım) tanıtım
- * satırından gelir ve DÜZ METİNDİR — link üretilmez. "Mediation",
+ * Üç ortağın etiketleri müşteri PDF'indeki ("OUR PEOPLE" / ilk kısım)
+ * tanıtım satırından gelir; Of Counsel kayıtlarının etiketleri ise kendi
+ * Key Focus başlıklarından KISALTILARAK türetilmiştir ve müşteri metni
+ * DEĞİLDİR (bkz. CLAUDE.md sapma 15). İkisi de DÜZ METİNDİR — link
+ * üretilmez. "Mediation",
  * "Regulatory" gibi başlıkların sitede karşılık gelen faaliyet alanı
  * sayfası yok; link kurmak kırık ya da yanlış eşleşme üretirdi. Gerçek
  * çapraz linkler detay sayfasındaki "Faaliyet Alanları" bölümündedir.

@@ -179,6 +179,16 @@ başlığı kullanıcı talimatıyla **kaldırılmıştı**; bu iki kayıtta yay
 Geri alınırsa yalnızca `content/avukatlar.json` içindeki ilgili metin
 düzeltilir veya kayıtlar silinir. Baro görüşü alınması önerilir. (01.10.2026)
 
+**15 için ek (15.12.2026) — çalışma alanı etiketleri.** Bugünden itibaren Egemen
+Işık, Ertuğrul Doğan Erzengin ve Türkan İrem Yalçın'ın `/ekibimiz` kartında da
+ortaklardaki gibi 4 kısa çalışma alanı etiketi (`practiceLabels`) gösteriliyor.
+Üç ortağın etiketleri müşteri PDF'inden gelir; bu üçünün etiketleri ise
+kullanıcı talimatıyla kendi `keyFocus` başlıklarından **kısaltılarak türetildi,
+müşteri metni değildir**. Etiketlerde "uzman" veya "deneyim" ifadesi yoktur
+(taranmıştır). Etiketler düz metindir, alan sayfalarına link vermez. Geri
+alınırsa yalnızca bu üç kaydın `practiceLabels` dizisi boşaltılır, kod
+değişmez. Müşteri onayı ve baro görüşü önerilir.
+
 ---
 
 ### 📌 Müşteriye sorulacak — karşılıksız Key Focus alanları
