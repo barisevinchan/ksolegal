@@ -52,9 +52,11 @@ export type Education = {
  * tabidir. Geri alınırsa YALNIZCA `Team.titles.mediator` değeri
  * "Arabulucu" / "Mediator" olarak değiştirilir; buradaki veri durur.
  *
- * `mediatorRegistered` "Uzman Arabulucu" istisnası kapsamında DEĞİLDİR:
- * TR etiketi "Arabulucu", EN etiketi müşteri metnindeki "Expert Mediator"
- * (iki dil uyuşmuyor — bkz. CLAUDE.md sapma 16).
+ * `mediatorRegistered` ("Uzman Arabulucu" / "Expert Mediator") Türkan İrem
+ * Yalçın içindir ve "Uzman Arabulucu" istisnasının BELGELİ kapsamı DIŞINDADIR
+ * (istisna Berkay Koçak ve Alper Örnek içindi); kullanıcı talimatıyla
+ * kullanılıyor — bkz. CLAUDE.md sapma 16. Ayrı anahtar bilerek korundu: geri
+ * alınırsa yalnızca bu etiket "Arabulucu" / "Mediator" yapılır.
  */
 export type TitleKey =
   | "attorney"
